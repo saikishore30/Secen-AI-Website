@@ -13,7 +13,7 @@ export default function Contact() {
   //   email: '',
   //   message: '',
   // });
-
+  //just new comment
   // const [submitted, setSubmitted] = useState(false);
 
   // const handleChange = (e) => {
