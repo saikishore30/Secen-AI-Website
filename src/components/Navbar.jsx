@@ -188,7 +188,7 @@ export default function Navbar() {
                   navigate("/#quote");
                 }
               }}
-              className="bg-neon text-dark-950 font-semibold px-6 py-2.5 rounded-full text-sm hover:shadow-lg hover:shadow-neon/20 transition-all duration-300 inline-block"
+              className={`font-semibold px-6 py-2.5 rounded-full text-sm hover:shadow-lg transition-all duration-300 inline-block ${isDark ? 'bg-neon text-dark-950 hover:shadow-neon/20' : 'bg-emerald-600 text-white hover:bg-emerald-700 hover:shadow-emerald-600/20'}`}
             >
               Get Quote
             </a>
@@ -319,7 +319,7 @@ export default function Navbar() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 20 }}
                   transition={{ delay: 0.4, duration: 0.4 }}
-                  className="mt-8 bg-neon text-dark-950 font-semibold px-8 py-4 rounded-full text-center text-base hover:shadow-lg hover:shadow-neon/20 transition-all duration-300"
+                  className={`mt-8 font-semibold px-8 py-4 rounded-full text-center text-base hover:shadow-lg transition-all duration-300 ${isDark ? 'bg-neon text-dark-950 hover:shadow-neon/20' : 'bg-emerald-600 text-white hover:bg-emerald-700 hover:shadow-emerald-600/20'}`}
                 >
                   Get Quote
                 </motion.a>

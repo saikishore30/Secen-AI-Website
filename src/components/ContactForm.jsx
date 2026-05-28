@@ -57,8 +57,8 @@ const ContactForm = () => {
         <button type="submit" style={{
           width: '100%',
           padding: '14px',
-          background: '#ccff00',
-          color: '#000',
+          background: isDark ? '#ccff00' : '#059669',
+          color: isDark ? '#000' : '#ffffff',
           border: 'none',
           borderRadius: '50px',
           fontSize: '16px',
